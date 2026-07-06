@@ -37,11 +37,23 @@ prompts/typeone-skill-extractor.md
 
 ## 怎么使用
 
+### 方式一：任意 AI 对话框（通用）
+
 1. 打开 `prompts/typeone-skill-extractor.md`。
 2. 复制整份 Prompt。
 3. 在需要提取的旧 AI 对话窗口中粘贴使用。
 4. 根据输出结果，整理出可以带到新窗口的上下文 Skill。
 5. 把不确定、没有原话证据或可能过时的信息留在“待验证与可能过时的信息”区，不要混入正文。
+
+### 方式二：Claude Code Skill（一次安装，随时调用）
+
+把 `skills/typeone-skill-extractor/` 整个目录复制到 `~/.claude/skills/` 下：
+
+```bash
+cp -r skills/typeone-skill-extractor ~/.claude/skills/
+```
+
+之后在任何 Claude Code 会话里输入 `/typeone-skill-extractor`，即可把当前窗口提取成 Skill 文档。
 
 ## 使用前的隐私提醒
 
